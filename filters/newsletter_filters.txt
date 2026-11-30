@@ -1,7 +1,7 @@
 ! Title: Web Annoyances Ultralist - Newsletter Subscription Filters
-! Checksum: s-NmQJtSnghyeYGHNk_Z1A
-! Last modified: 2026-06-08 12:34 UTC
-! Version: 202606081234
+! Checksum: J51QjcFx7M_HZCKOmDjy0Q
+! Last modified: 2026-11-30 20:42 UTC
+! Version: 202611302042
 ! Last Modified: 2026-01-19 08:37 UTC
 ! Expires: 2 Days (Update Frequency)
 ! Description: Web Annoyances Ultralist Sublist for newsletter annoyances - Remove newsletter & other subscription cosmetic elements.
@@ -81,7 +81,7 @@ bankingdive.com,biopharmadive.com,cfodive.com,ciodive.com,constructiondive.com,e
 bankrate.com##.cxp-email-capture-banners
 barstoolsports.com,newsday.com##.newsletterSignup
 baseballdailydigest.com,dispatchtribunal.com,fairfieldcurrent.com,financerecorder.com,marketbeat.com,mayfieldrecorder.com,mitchellmessenger.com,rivertonroll.com,slatersentinel.com,sundanceherald.com,techknowbits.com,thecerbatgem.com,trentdailytimes.com###BelowPostRegistrationEmail, [href^="/daily-email-updates-basic/"]:upward()
-baseballdailydigest.com,dispatchtribunal.com,fairfieldcurrent.com,financerecorder.com,marketbeat.com,mayfieldrecorder.com,rivertonroll.com,slatersentinel.com,sundanceherald.com,techknowbits.com,thecerbatgem.com##.entry > div[style^="float:left;"], .sidebar-email, form[action*="marketbeat.com/newsletter"]
+dispatchtribunal.com,fairfieldcurrent.com,financerecorder.com,marketbeat.com,mayfieldrecorder.com,rivertonroll.com,slatersentinel.com,sundanceherald.com,techknowbits.com,thecerbatgem.com##.entry > div[style^="float:left;"], .sidebar-email, form[action*="marketbeat.com/newsletter"]
 bb4sp.com###mailchimpsf_widget-2
 bbc.co.uk,bbc.com##.news-app-promo, .ws-c-news-daily
 bearingarms.com,consumerreports.org,redstate.com,twitchy.com##.newsletter-sign-up
