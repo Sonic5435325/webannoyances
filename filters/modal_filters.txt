@@ -1,7 +1,7 @@
 ! Title: Web Annoyances Ultralist - Modal Overlay Filters
-! Checksum: UYrcmFnE7MZu0VkRgtueEw
-! Last modified: 2026-06-19 04:17 UTC
-! Version: 202606081234
+! Checksum: Z6Dw2HhEAAKyJAjhwXCMIg
+! Last modified: 2026-11-30 20:42 UTC
+! Version: 202611302042
 ! Expires: 2 Days (Update Frequency)
 ! Description: Web Annoyances Ultralist Sublist for Modal Overlay's - Remove interstitial modal overlay elements - also includes removal of other page covering elements. Cookie/GDPR notices will be removed in Cookie Filters sublist
 ! Homepage: https://github.com/LanikSJ/webannoyances
@@ -129,7 +129,7 @@ baltimoresun.com,capitalgazette.com,chicagotribune.com,citypaper.com,courant.com
 baltimoresun.com,capitalgazette.com,chicagotribune.com,citypaper.com,courant.com,dailypress.com,mcall.com,nydailynews.com,orlandosentinel.com,pilotonline.com,sun-sentinel.com##html[data-dss-meterup], [data-dss-meterup] body:style(overflow: auto !important;)
 bankrate.com##.glyphicon-arrow-up.glyphicon
 barbecuebible.com###newsletter_pop, #newsletter_pop_bg
-baseballdailydigest.com,dispatchtribunal.com,fairfieldcurrent.com,financerecorder.com,marketbeat.com,mayfieldrecorder.com,rivertonroll.com,slatersentinel.com,sundanceherald.com,techknowbits.com,thecerbatgem.com###exit-overlay, #exit-overlay-inline, #mb-bar, #optinform-container, #SecondaryPush, .mcwidget-overlay
+dispatchtribunal.com,fairfieldcurrent.com,financerecorder.com,marketbeat.com,mayfieldrecorder.com,rivertonroll.com,slatersentinel.com,sundanceherald.com,techknowbits.com,thecerbatgem.com###exit-overlay, #exit-overlay-inline, #mb-bar, #optinform-container, #SecondaryPush, .mcwidget-overlay
 batcmd.com###cmsg
 bathandbodyworks.com,bt.com,canadagoose.com,crucial.com,greencarreports.com,mattressfirm.com,motorauthority.com,paypal-community.com,rag-bone.com##.ui-dialog, .ui-widget-overlay
 beautifulpixels.com###ml-webforms-popup-536841
