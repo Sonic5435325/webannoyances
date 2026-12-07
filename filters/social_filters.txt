@@ -1,7 +1,7 @@
 ! Title: Web Annoyances Ultralist - Social Filters
-! Checksum: 3efbVWrQDyFfXXw5jiwLrQ
-! Last modified: 2026-07-13 11:05 UTC
-! Version: 202607131105
+! Checksum: ehJ96rnxIcznINFaBqp-wg
+! Last modified: 2026-12-07 21:14 UTC
+! Version: 202612072114
 ! Last Modified: 2026-02-09 08:54 UTC
 ! Expires: 2 Days (Update Frequency)
 ! Description: Web Annoyances Ultralist Sublist for social networking & sharing - Remove third party social media share sections, icons & other cosmetic elements.
@@ -133,7 +133,7 @@ bakersfield.com##.fb.btn-link.btn-md.btn, .li.btn-link.btn-md.btn, .tw.btn-link.
 bangkokpost.com##.icon-line, article > div.box-share--h.box-share > ul > li > .track, article > div.box-share--h.box-share > ul > li:not(li:nth-of-type(4))
 barrons.com##.article_tools
 barstoolsports.com##.bs-sharingLinks, .bs-socialCard
-baseballdailydigest.com,dispatchtribunal.com,fairfieldcurrent.com,financerecorder.com,marketbeat.com,mayfieldrecorder.com,rivertonroll.com,slatersentinel.com,sundanceherald.com,techknowbits.com,thecerbatgem.com##.mobile-hide
+dispatchtribunal.com,fairfieldcurrent.com,financerecorder.com,marketbeat.com,mayfieldrecorder.com,rivertonroll.com,slatersentinel.com,sundanceherald.com,techknowbits.com,thecerbatgem.com##.mobile-hide
 bb4sp.com,freedomoutpost.com,sonsoflibertymedia.com##.essb_links
 bbc.co.uk,bbc.com###follow-us, #shareIcon, .amp-o-share-tools, .follow-us, .gelicon--share, .share--article, .share-icon, .share-tools, .share-tools__container, .share-tools__toggle, .share__title, .ws-c-social-slice__icons
 bcrnews.com,crestonnews.com,daily-chronicle.com,heraldlife.com,kcchronicle.com,kendallcountynow.com,lakecountyjournal.com,midweeknews.com,morrisherald-news.com,mysuburbanlife.com,mywebtimes.com,newtondailynews.com,nwherald.com,oglecountynews.com,osceolaiowa.com,profootballweekly.com,putnamcountyrecord.com,saukvalley.com,shawmedia.com,theherald-news.com,tonicanews.com,valleylifepress.com###sharewrapper
@@ -376,7 +376,6 @@ fifa.com##.fi-article__social-wrap, .fi-footer-link__social, .fi-section-header_
 filehippo.com###___plus_0
 financesonline.com###fot-social, #fot-social-inline
 financialpost.com,nationalpost.com###breakingnews-social, .custom-share-icon, .mobile-story-share-container, .share-button__wrapper, .share-facebook, .share-more, .share-reddit, .share-twitter
-find.xyz##.share-create
 fineartamerica.com###socialDiv
 firefox.com##.social_container
 fivethirtyeight.com##.custom-like-follow, .liveblog-share, .lp-share
@@ -593,7 +592,6 @@ manutd.com##.home-content-panel__details-social__icons
 marketbeat.com###shareWidget
 marketwatch.com###share-bar, #share-tools-fixed, #site-share, #site-share-footer, #storytoolsplaceholder, .fyre-notifier-container, .sharrre.js-facebook, .sharrre.js-flipboard, .sharrre.js-linkedin, .sharrre.js-twitter
 marriott.com##.article-sidebar
-marshallbrain.com##.ztb-sb-widget-iframe
 marthastewart.com##.footer-sticky-social-container
 mashable.com##.article-shares-stub, .follow-channel, .microcontent-shares, .pull-right.follow-menu.submenu.follow, .video-shares
 massivesci.com##.ShareButtons
